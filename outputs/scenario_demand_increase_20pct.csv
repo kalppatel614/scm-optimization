@@ -1,0 +1,13 @@
+zone,state,demand_tonnes_per_month,data_type
+Surat,Gujarat,1080.0,Synthetic assumption
+Vadodara,Gujarat,900.0,Synthetic assumption
+Rajkot,Gujarat,780.0,Synthetic assumption
+Nashik,Maharashtra,960.0,Synthetic assumption
+Chhatrapati Sambhajinagar,Maharashtra,840.0,Synthetic assumption
+Bhopal,Madhya Pradesh,1020.0,Synthetic assumption
+Jabalpur,Madhya Pradesh,780.0,Synthetic assumption
+Raipur,Chhattisgarh,900.0,Synthetic assumption
+Vijayawada,Andhra Pradesh,960.0,Synthetic assumption
+Chennai,Tamil Nadu,1320.0,Synthetic assumption
+Kochi,Kerala,1020.0,Synthetic assumption
+Jaipur,Rajasthan,1440.0,Synthetic assumption

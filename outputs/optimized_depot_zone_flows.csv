@@ -1,0 +1,61 @@
+depot,zone,quantity_tonnes
+Mumbai,Surat,900.0
+Mumbai,Vadodara,600.0
+Mumbai,Rajkot,0.0
+Mumbai,Nashik,800.0
+Mumbai,Chhatrapati Sambhajinagar,700.0
+Mumbai,Bhopal,0.0
+Mumbai,Jabalpur,0.0
+Mumbai,Raipur,0.0
+Mumbai,Vijayawada,0.0
+Mumbai,Chennai,0.0
+Mumbai,Kochi,0.0
+Mumbai,Jaipur,0.0
+Indore,Surat,0.0
+Indore,Vadodara,150.0
+Indore,Rajkot,650.0
+Indore,Nashik,0.0
+Indore,Chhatrapati Sambhajinagar,0.0
+Indore,Bhopal,850.0
+Indore,Jabalpur,0.0
+Indore,Raipur,0.0
+Indore,Vijayawada,0.0
+Indore,Chennai,0.0
+Indore,Kochi,0.0
+Indore,Jaipur,850.0
+Nagpur,Surat,0.0
+Nagpur,Vadodara,0.0
+Nagpur,Rajkot,0.0
+Nagpur,Nashik,0.0
+Nagpur,Chhatrapati Sambhajinagar,0.0
+Nagpur,Bhopal,0.0
+Nagpur,Jabalpur,650.0
+Nagpur,Raipur,750.0
+Nagpur,Vijayawada,800.0
+Nagpur,Chennai,0.0
+Nagpur,Kochi,0.0
+Nagpur,Jaipur,0.0
+Bengaluru,Surat,0.0
+Bengaluru,Vadodara,0.0
+Bengaluru,Rajkot,0.0
+Bengaluru,Nashik,0.0
+Bengaluru,Chhatrapati Sambhajinagar,0.0
+Bengaluru,Bhopal,0.0
+Bengaluru,Jabalpur,0.0
+Bengaluru,Raipur,0.0
+Bengaluru,Vijayawada,0.0
+Bengaluru,Chennai,1100.0
+Bengaluru,Kochi,850.0
+Bengaluru,Jaipur,0.0
+Delhi,Surat,0.0
+Delhi,Vadodara,0.0
+Delhi,Rajkot,0.0
+Delhi,Nashik,0.0
+Delhi,Chhatrapati Sambhajinagar,0.0
+Delhi,Bhopal,0.0
+Delhi,Jabalpur,0.0
+Delhi,Raipur,0.0
+Delhi,Vijayawada,0.0
+Delhi,Chennai,0.0
+Delhi,Kochi,0.0
+Delhi,Jaipur,350.0

@@ -1,0 +1,6 @@
+depot,state,capacity_tonnes_per_month,fixed_cost_inr_per_month,handling_cost_inr_per_tonne,data_type,assigned_demand_tonnes_per_month,secondary_transport_cost_inr,assigned_zones,capacity_utilization_pct,excess_demand_tonnes_per_month,capacity_status
+Mumbai,Maharashtra,3000,450000,120,Synthetic assumption,2400,3118500.0,3,80.0,0,Within Capacity
+Indore,Madhya Pradesh,2500,300000,100,Synthetic assumption,2250,3930000.0,3,90.0,0,Within Capacity
+Nagpur,Maharashtra,2500,320000,105,Synthetic assumption,2200,3946250.0,3,88.0,0,Within Capacity
+Bengaluru,Karnataka,3000,400000,115,Synthetic assumption,1950,4262500.0,2,65.0,0,Within Capacity
+Delhi,Delhi,3500,500000,125,Synthetic assumption,1200,1680000.0,1,34.285714285714285,0,Within Capacity

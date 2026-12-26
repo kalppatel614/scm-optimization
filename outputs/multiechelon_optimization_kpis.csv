@@ -1,0 +1,15 @@
+KPI,Value,Unit
+Total Monthly Demand,10000.0,Tonnes
+Total Monthly Network Cost,36362775.0,INR
+Network Cost per Tonne,3636.2775,INR/tonne
+Primary Transportation Cost,14739025.0,INR
+Secondary Transportation Cost,18403750.0,INR
+Depot Fixed Cost,1970000.0,INR
+Depot Handling Cost,1250000.0,INR
+Demand Fulfillment,100.0,%
+Active Depots,5.0,Count
+Active Plants,3.0,Count
+Overall Plant Utilization,83.33333333333334,%
+Average Primary Distance,421.115,km
+Average Secondary Distance,368.075,km
+Average Combined Network Distance,789.19,km

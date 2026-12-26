@@ -1,0 +1,7 @@
+
+depot,state,capacity_tonnes_per_month,fixed_cost_inr_per_month,handling_cost_inr_per_tonne,data_type
+Mumbai,Maharashtra,3000,450000,120,Synthetic assumption
+Indore,Madhya Pradesh,2500,300000,100,Synthetic assumption
+Nagpur,Maharashtra,2500,320000,105,Synthetic assumption
+Bengaluru,Karnataka,3000,400000,115,Synthetic assumption
+Delhi,Delhi,3500,500000,125,Synthetic assumption

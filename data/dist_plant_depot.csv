@@ -1,0 +1,17 @@
+
+plant,depot,distance_km,source,collection_date
+Ahmedabad,Mumbai,539,Road-distance reference estimate,2026-12-16
+Ahmedabad,Indore,414,Road-distance reference estimate,2026-12-16
+Ahmedabad,Nagpur,859,Road-distance reference estimate,2026-12-16
+Ahmedabad,Bengaluru,1495,Road-distance reference estimate,2026-12-16
+Ahmedabad,Delhi,948,Road-distance reference estimate,2026-12-16
+Pune,Mumbai,147,Road-distance reference estimate,2026-12-16
+Pune,Indore,624,Road-distance reference estimate,2026-12-16
+Pune,Nagpur,757,Road-distance reference estimate,2026-12-16
+Pune,Bengaluru,840,Road-distance reference estimate,2026-12-16
+Pune,Delhi,1540,Road-distance reference estimate,2026-12-16
+Hyderabad,Mumbai,758,Road-distance reference estimate,2026-12-16
+Hyderabad,Indore,879,Road-distance reference estimate,2026-12-16
+Hyderabad,Nagpur,516,Road-distance reference estimate,2026-12-16
+Hyderabad,Bengaluru,570,Road-distance reference estimate,2026-12-16
+Hyderabad,Delhi,1539,Road-distance reference estimate,2026-12-16

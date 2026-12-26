@@ -1,0 +1,7 @@
+
+assumption_name,value,unit,description,data_type
+primary_freight_rate,3.5,INR_per_tonne_km,Plant to depot transportation rate,Synthetic assumption
+secondary_freight_rate,5.0,INR_per_tonne_km,Depot to demand zone transportation rate,Synthetic assumption
+planning_period,1,month,Monthly planning horizon,Synthetic assumption
+currency_conversion,1,INR,Reporting currency is Indian Rupees,Synthetic assumption
+direct_freight_rate,4.0,INR_per_tonne_km,Illustrative direct plant to demand zone transportation rate,Synthetic assumption

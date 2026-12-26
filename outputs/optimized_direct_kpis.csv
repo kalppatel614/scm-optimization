@@ -1,0 +1,9 @@
+kpi,value,unit
+Total Monthly Demand,10000.0,tonnes/month
+Total Quantity Shipped,10000.0,tonnes/month
+Total Monthly Transportation Cost,19195800.0,INR/month
+Transportation Cost per Tonne,1919.58,INR/tonne
+Demand Fulfillment Percentage,100.0,%
+Active Shipping Routes,13.0,routes
+Active Plants,3.0,plants
+Overall Plant Capacity Utilization,83.33333333333334,%

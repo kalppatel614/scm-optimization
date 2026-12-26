@@ -1,0 +1,16 @@
+plant,depot,quantity_tonnes
+Ahmedabad,Mumbai,0.0
+Ahmedabad,Indore,2500.0
+Ahmedabad,Nagpur,0.0
+Ahmedabad,Bengaluru,0.0
+Ahmedabad,Delhi,350.0
+Pune,Mumbai,3000.0
+Pune,Indore,0.0
+Pune,Nagpur,650.0
+Pune,Bengaluru,0.0
+Pune,Delhi,0.0
+Hyderabad,Mumbai,0.0
+Hyderabad,Indore,0.0
+Hyderabad,Nagpur,1550.0
+Hyderabad,Bengaluru,1950.0
+Hyderabad,Delhi,0.0

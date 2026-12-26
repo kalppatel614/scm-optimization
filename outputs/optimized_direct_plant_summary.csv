@@ -1,0 +1,4 @@
+plant,total_shipped_tonnes_per_month,total_transport_cost_inr,capacity_tonnes_per_month,capacity_utilization_pct
+Ahmedabad,4350.0,6873800.0,4500,96.66666666666667
+Hyderabad,3500.0,8002000.0,3500,100.0
+Pune,2150.0,4320000.0,4000,53.75

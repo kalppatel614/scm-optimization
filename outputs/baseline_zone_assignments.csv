@@ -1,0 +1,13 @@
+zone,state,nearest_depot,nearest_distance_km,demand_tonnes_per_month,secondary_transport_cost_inr
+Surat,Gujarat,Mumbai,284,900,1278000.0
+Vadodara,Gujarat,Indore,333,750,1248750.0
+Rajkot,Gujarat,Indore,570,650,1852500.0
+Nashik,Maharashtra,Mumbai,167,800,668000.0
+Chhatrapati Sambhajinagar,Maharashtra,Mumbai,335,700,1172500.0
+Bhopal,Madhya Pradesh,Indore,195,850,828750.0
+Jabalpur,Madhya Pradesh,Nagpur,270,650,877500.0
+Raipur,Chhattisgarh,Nagpur,285,750,1068750.0
+Vijayawada,Andhra Pradesh,Nagpur,500,800,2000000.0
+Chennai,Tamil Nadu,Bengaluru,350,1100,1925000.0
+Kochi,Kerala,Bengaluru,550,850,2337500.0
+Jaipur,Rajasthan,Delhi,280,1200,1680000.0

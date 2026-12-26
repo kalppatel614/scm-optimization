@@ -1,0 +1,8 @@
+Metric,Value
+Total Candidate Depots,5.0
+Optimized Open Depots,5.0
+Optimized Closed Depots,0.0
+Total Demand Served (tonnes),10000.0
+Fixed Cost if All Depots Open (INR),1970000.0
+Optimized Fixed Cost (INR),1970000.0
+Fixed Cost Avoided (INR),0.0

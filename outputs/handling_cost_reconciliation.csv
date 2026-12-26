@@ -1,0 +1,6 @@
+depot,handling_rate_inr_per_tonne,dataframe_quantity,pulp_quantity,dataframe_handling_cost,pulp_handling_cost,quantity_difference,cost_difference
+Mumbai,120,3000.0,3000.0,360000.0,360000.0,0.0,0.0
+Indore,100,2500.0,2500.0,250000.0,250000.0,0.0,0.0
+Nagpur,105,2200.0,2200.0,231000.0,231000.0,0.0,0.0
+Bengaluru,115,1950.0,1950.0,224250.0,224250.0,0.0,0.0
+Delhi,125,350.0,350.0,43750.0,43750.0,0.0,0.0

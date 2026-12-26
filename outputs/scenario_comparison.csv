@@ -1,0 +1,8 @@
+scenario,change,network_cost_inr,cost_change_inr,cost_change_percent,status
+Base Case,Original conditions,36221775.0,0.0,0.0,Reference
+Demand +10%,Demand increased by 10%,,,,Re-optimization pending
+Demand +20%,Demand increased by 20%,,,,Re-optimization pending
+Freight +15%,Both freight rates increased by 15%,41193191.25,4971416.25,13.724938245019747,Calculated at base flows
+Freight -10%,Both freight rates decreased by 10%,32907497.5,-3314277.5,-9.14995883001316,Calculated at base flows
+Mumbai Capacity -30%,Mumbai depot capacity reduced by 30%,,,,Re-optimization pending
+Depot Fixed Cost +20%,All depot fixed costs increased by 20%,36615775.0,394000.0,1.0877434913115103,Calculated at base decisions

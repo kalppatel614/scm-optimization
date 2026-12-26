@@ -1,0 +1,13 @@
+zone,quantity_received_tonnes,demand_tonnes,fulfillment_percent
+Surat,900.0,900,100.0
+Vadodara,750.0,750,100.0
+Rajkot,650.0,650,100.0
+Nashik,800.0,800,100.0
+Chhatrapati Sambhajinagar,700.0,700,100.0
+Bhopal,850.0,850,100.0
+Jabalpur,650.0,650,100.0
+Raipur,750.0,750,100.0
+Vijayawada,800.0,800,100.0
+Chennai,1100.0,1100,100.0
+Kochi,850.0,850,100.0
+Jaipur,1200.0,1200,100.0

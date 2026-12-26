@@ -1,0 +1,5 @@
+kpi,value,unit
+Total Monthly Demand,10000.0,tonnes/month
+Total Monthly Secondary Transportation Cost,16937250.0,INR/month
+Demand-Weighted Average Distance,338.745,km
+Secondary Transportation Cost per Tonne,1693.725,INR/tonne
